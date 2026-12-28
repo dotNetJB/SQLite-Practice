@@ -1,4 +1,6 @@
-﻿SQLite version 3.55.0 2026-12-07 14:18:39
+﻿Fishing Practice - Session 01
+
+SQLite version 3.55.0 2026-12-07 14:18:39
 Enter ".help" for usage hints.
 SQLite-3.55 Fishing_practice.db-> SELECT *
                               ;-> FROM catches
